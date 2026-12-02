@@ -7,7 +7,11 @@
   },
   "newProjectRoot": "projects",
   "projects": {
+<<<<<<< HEAD
     "AngularProject4dasi13": {
+=======
+    "projet": {
+>>>>>>> 5140373d66edc0bd46fae721b34e621f2cd96a8b
       "projectType": "application",
       "schematics": {},
       "root": "",
@@ -26,8 +30,13 @@
               }
             ],
             "styles": [
+<<<<<<< HEAD
               "node_modules/bootstrap/dist/css/bootstrap.min.css",
                "src/styles.css"
+=======
+               "src/styles.css",
+  "node_modules/bootstrap/dist/css/bootstrap.min.css"
+>>>>>>> 5140373d66edc0bd46fae721b34e621f2cd96a8b
             ]
           },
           "configurations": {
@@ -58,10 +67,17 @@
           "builder": "@angular/build:dev-server",
           "configurations": {
             "production": {
+<<<<<<< HEAD
               "buildTarget": "AngularProject4dasi13:build:production"
             },
             "development": {
               "buildTarget": "AngularProject4dasi13:build:development"
+=======
+              "buildTarget": "projet:build:production"
+            },
+            "development": {
+              "buildTarget": "projet:build:development"
+>>>>>>> 5140373d66edc0bd46fae721b34e621f2cd96a8b
             }
           },
           "defaultConfiguration": "development"

@@ -1,4 +1,8 @@
+<<<<<<< HEAD
 # AngularProject4dasi13
+=======
+# Projet
+>>>>>>> 5140373d66edc0bd46fae721b34e621f2cd96a8b
 
 This project was generated using [Angular CLI](https://github.com/angular/angular-cli) version 21.2.30.
 

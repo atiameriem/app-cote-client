@@ -1,5 +1,9 @@
 {
+<<<<<<< HEAD
   "name": "angular-project4dasi13",
+=======
+  "name": "projet",
+>>>>>>> 5140373d66edc0bd46fae721b34e621f2cd96a8b
   "version": "0.0.0",
   "scripts": {
     "ng": "ng",
@@ -9,7 +13,11 @@
     "test": "ng test"
   },
   "private": true,
+<<<<<<< HEAD
   "packageManager": "npm@10.9.9",
+=======
+  "packageManager": "npm@11.16.0",
+>>>>>>> 5140373d66edc0bd46fae721b34e621f2cd96a8b
   "dependencies": {
     "@angular/common": "^21.2.0",
     "@angular/compiler": "^21.2.0",
