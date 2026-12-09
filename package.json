@@ -1,17 +1,37 @@
+<<<<<<< HEAD
 
 {
   "name": "angular-project4dasi13",
+=======
+{
+<<<<<<< HEAD
+  "name": "angular-project4dasi13",
+=======
+  "name": "projet",
+>>>>>>> 5140373d66edc0bd46fae721b34e621f2cd96a8b
+>>>>>>> 094a7c1efe3537cd8c4bdfb2dd8e2110cedf17e1
   "version": "0.0.0",
   "scripts": {
     "ng": "ng",
     "start": "ng serve",
     "build": "ng build",
     "watch": "ng build --watch --configuration development",
+<<<<<<< HEAD
     "test": "ng test",
     "api": "json-server --watch db.json --port 3000"
   },
   "private": true,
   "packageManager": "npm@10.9.9",
+=======
+    "test": "ng test"
+  },
+  "private": true,
+<<<<<<< HEAD
+  "packageManager": "npm@10.9.9",
+=======
+  "packageManager": "npm@11.16.0",
+>>>>>>> 5140373d66edc0bd46fae721b34e621f2cd96a8b
+>>>>>>> 094a7c1efe3537cd8c4bdfb2dd8e2110cedf17e1
   "dependencies": {
     "@angular/common": "^21.2.0",
     "@angular/compiler": "^21.2.0",
@@ -28,6 +48,7 @@
     "@angular/cli": "^21.2.30",
     "@angular/compiler-cli": "^21.2.0",
     "jsdom": "^28.0.0",
+<<<<<<< HEAD
     "json-server": "^0.17.4",
     "prettier": "^3.8.1",
     "typescript": "~5.9.2",
@@ -35,5 +56,10 @@
   },
   "allowScripts": {
     "esbuild@0.28.1": true
+=======
+    "prettier": "^3.8.1",
+    "typescript": "~5.9.2",
+    "vitest": "^4.0.8"
+>>>>>>> 094a7c1efe3537cd8c4bdfb2dd8e2110cedf17e1
   }
 }

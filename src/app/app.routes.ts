@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 
 import { Routes } from '@angular/router';
 import { Home } from './core/home/home';
@@ -26,3 +27,8 @@ export const routes: Routes = [
   { path: '**', component: NotFound }
 
 ];
+=======
+import { Routes } from '@angular/router';
+
+export const routes: Routes = [];
+>>>>>>> 094a7c1efe3537cd8c4bdfb2dd8e2110cedf17e1
