@@ -1,0 +1,50 @@
+
+<p>conf-deatails works!</p>
+
+@if (condD()) {
+  <section class="card" style="max-width: 500px">
+
+    <img [src]="condD()!.imageUrl"
+         class="card-img-top"
+         alt="conf image">
+
+    <div class="card-body">
+
+      <h4 class="card-title">
+        {{ condD()!.titre | uppercase }}
+      </h4>
+
+      <p class="card-text">
+        {{ condD()!.description }}
+      </p>
+
+      <p>
+        Catégorie : {{ condD()!.category }}
+      </p>
+
+      <p>
+        Date : {{ condD()!.date | date:'dd-MM-yyyy' }}
+      </p>
+
+      <p>
+        Lieu : {{ condD()!.lieu }}
+      </p>
+
+      <p>
+        Prix : {{ condD()!.prix }} DT
+      </p>
+
+      <p>
+        Nombre de places : {{ condD()!.nbPlaces }}
+      </p>
+
+      <p>
+        Likes : {{ condD()!.nbLikes }}
+      </p>
+
+    </div>
+
+  </section>
+} @else {
+  <p>Conférence introuvable !</p>
+}

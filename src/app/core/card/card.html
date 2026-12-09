@@ -27,6 +27,11 @@
             (click)="like.emit(confCard())">
       Liker ({{ confCard().nbLikes }})
     </button>
+    <button class="btn btn-primary"
+            [routerLink]="['/conferences', confCard().id]">
+      Details
+    </button>
+
 
   </div>
 

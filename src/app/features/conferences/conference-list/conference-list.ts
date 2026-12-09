@@ -1,9 +1,10 @@
-import { Component, signal } from '@angular/core';
+import { Component, inject, signal } from '@angular/core';
 import { Conference } from '../../../models/conference';
 import { CommonModule } from '@angular/common';
 import { FormsModule } from '@angular/forms';
 import { Card } from '../../../core/card/card';
 import { Favorite } from '../../../core/favorite/favorite';
+import { ConfServices } from '../../../services/conf-services';
 @Component({
   selector: 'app-conference-list',
   imports: [CommonModule, FormsModule, Card, Favorite],
@@ -11,6 +12,7 @@ import { Favorite } from '../../../core/favorite/favorite';
   styleUrl: './conference-list.css',
 })
 export class ConferenceList {
+  confService = inject(ConfServices);
 
   x = signal(1);
 
@@ -84,7 +86,7 @@ export class ConferenceList {
     }
   }
 likeConference(conf: Conference) {
-  this.confList.update(list =>
+  this.confService.getlist().update(list =>
     list.map(c =>
       c.id === conf.id
         ? { ...c, nbLikes: c.nbLikes + 1 }
@@ -93,7 +95,7 @@ likeConference(conf: Conference) {
   );
 }
   search() {
-    return this.confList().filter(conf =>
+    return this.confService.getlist()().filter(conf =>
       conf.titre.toLowerCase().includes(this.searchItem.toLowerCase())
     );
   }
