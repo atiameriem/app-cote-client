@@ -1,40 +1,33 @@
-<h1>{{ title }}</h1>
-<h2>{{ x() }}</h2>
+<div class="page">
+  <header class="header">
+    <h1>{{ title }}</h1>
+    <input type="search"
+           class="search"
+           placeholder="🔍 Rechercher par titre..."
+           [(ngModel)]="searchItem">
+  </header>
 
-<div>
-  <input type="text"
-         placeholder="taper le titre"
-         [(ngModel)]="searchItem">
-  {{ searchItem }}
-</div>
-
-<div class="container-fluid"
-     style="display: flex; flex-wrap: wrap; gap: 20px;">
-
-  @for (conf of search(); track conf.id) {
-
-    @if (conf.nbPlaces > 0) {
-
-      <app-card
-        [confCard]="conf"
-        (addFavorite)="addToFavorite($event)"
-        (like)="likeConference($event)">
-      </app-card>
-
+  <section class="grid">
+    @for (conf of search(); track conf.id) {
+      @if (conf.nbPlaces > 0) {
+        <app-card
+          [confCard]="conf"
+          (addFavorite)="addToFavorite($event)"
+          (like)="likeConference($event)">
+        </app-card>
+      }
+    } @empty {
+      <p class="empty">Aucune conférence n'est disponible pour le moment</p>
     }
+  </section>
 
-  } @empty {
-    <h2>aucune conference n'est disponible pour le moment</h2>
-  }
+  <h2 class="section-title">⭐ Mes favoris ({{ favoriteListe().length }})</h2>
 
-</div>
-
-<h1>favorite list</h1>
-
-<div>
-  @for (fconf of favoriteListe(); track fconf.id) {
-
-    <app-favorite [favConf]="fconf"></app-favorite>
-
-  }
+  <section class="grid">
+    @for (fconf of favoriteListe(); track fconf.id) {
+      <app-favorite [favConf]="fconf"></app-favorite>
+    } @empty {
+      <p class="empty">Aucun favori pour le moment</p>
+    }
+  </section>
 </div>

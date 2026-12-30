@@ -3,19 +3,11 @@
   "version": 1,
   "cli": {
     "packageManager": "npm",
-    "analytics": false
+    "analytics": "109cd945-6ad4-4567-863d-7f7d09d1c7ef"
   },
   "newProjectRoot": "projects",
   "projects": {
-<<<<<<< HEAD
-    "AngularProject4dasi13": {
-=======
-<<<<<<< HEAD
-    "AngularProject4dasi13": {
-=======
-    "projet": {
->>>>>>> 5140373d66edc0bd46fae721b34e621f2cd96a8b
->>>>>>> 094a7c1efe3537cd8c4bdfb2dd8e2110cedf17e1
+    "conferens_project": {
       "projectType": "application",
       "schematics": {},
       "root": "",
@@ -34,18 +26,8 @@
               }
             ],
             "styles": [
-<<<<<<< HEAD
-              "node_modules/bootstrap/dist/css/bootstrap.min.css",
-               "src/styles.css"
-=======
-<<<<<<< HEAD
-              "node_modules/bootstrap/dist/css/bootstrap.min.css",
-               "src/styles.css"
-=======
-               "src/styles.css",
-  "node_modules/bootstrap/dist/css/bootstrap.min.css"
->>>>>>> 5140373d66edc0bd46fae721b34e621f2cd96a8b
->>>>>>> 094a7c1efe3537cd8c4bdfb2dd8e2110cedf17e1
+              "src/styles.css"
+              "node_modules/bootstrap/dist/css/bootstrap.min.css"
             ]
           },
           "configurations": {
@@ -76,23 +58,10 @@
           "builder": "@angular/build:dev-server",
           "configurations": {
             "production": {
-<<<<<<< HEAD
-=======
-<<<<<<< HEAD
->>>>>>> 094a7c1efe3537cd8c4bdfb2dd8e2110cedf17e1
-              "buildTarget": "AngularProject4dasi13:build:production"
+              "buildTarget": "conferens_project:build:production"
             },
             "development": {
-              "buildTarget": "AngularProject4dasi13:build:development"
-<<<<<<< HEAD
-=======
-=======
-              "buildTarget": "projet:build:production"
-            },
-            "development": {
-              "buildTarget": "projet:build:development"
->>>>>>> 5140373d66edc0bd46fae721b34e621f2cd96a8b
->>>>>>> 094a7c1efe3537cd8c4bdfb2dd8e2110cedf17e1
+              "buildTarget": "conferens_project:build:development"
             }
           },
           "defaultConfiguration": "development"

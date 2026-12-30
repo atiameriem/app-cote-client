@@ -10,9 +10,11 @@ import { RouterLink } from '@angular/router';
   styleUrl: './card.css',
 })
 export class Card {
+
   confCard = input.required<Conference>();
 
   addFavorite = output<Conference>();
 
   like = output<Conference>();
+
 }
